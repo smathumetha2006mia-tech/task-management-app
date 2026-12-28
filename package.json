@@ -1,0 +1,23 @@
+{
+  "name": "taskflow-app",
+  "version": "1.0.0",
+  "description": "Full-stack Task Management web application with authentication, authorization, CRUD operations, real-time WebSocket updates, and responsive UI.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "task-management",
+    "kanban",
+    "websocket",
+    "authentication",
+    "authorization",
+    "responsive"
+  ],
+  "license": "MIT"
+}

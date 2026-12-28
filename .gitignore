@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.local
+
+# Runtime generated data & signing secret
+data/db.json
+data/db.json.tmp
+data/.secret
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
